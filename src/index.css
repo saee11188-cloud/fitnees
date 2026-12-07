@@ -1,0 +1,108 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  margin: 0;
+  font-family: 'Cairo', -apple-system, BlinkMacSystemFont, 'Segoe UI', Tahoma, sans-serif;
+  background-color: #020617;
+  color: #f8fafc;
+  overflow-x: hidden;
+}
+
+/* Anatomical muscle states & pulse animations */
+.muscle-region {
+  transition: fill 0.25s ease, opacity 0.25s ease, stroke 0.25s ease;
+}
+
+.muscle-interactive {
+  cursor: pointer;
+}
+
+.muscle-interactive:hover {
+  opacity: 0.95;
+  stroke: #f8fafc;
+  stroke-width: 1.5;
+}
+
+.muscle-idle {
+  fill: #334155;
+  opacity: 0.45;
+  stroke: #475569;
+  stroke-width: 0.6;
+}
+
+.muscle-covered {
+  fill: #10b981;
+  opacity: 0.68;
+  stroke: #6ee7b7;
+  stroke-width: 0.9;
+}
+
+.muscle-primary {
+  fill: #f43f5e;
+  stroke: #fda4af;
+  stroke-width: 1.2;
+  filter: url(#glowPrimary);
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: musclePulsePrimary 1.4s ease-in-out infinite;
+}
+
+.muscle-secondary {
+  fill: #f59e0b;
+  stroke: #fcd34d;
+  stroke-width: 0.9;
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: musclePulseSecondary 1.8s ease-in-out infinite;
+}
+
+.muscle-selected {
+  fill: #06b6d4;
+  stroke: #a5f3fc;
+  stroke-width: 1.6;
+  filter: url(#glowPrimary);
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: musclePulsePrimary 1.3s ease-in-out infinite;
+}
+
+@keyframes musclePulsePrimary {
+  0%, 100% {
+    opacity: 0.72;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.03);
+  }
+}
+
+@keyframes musclePulseSecondary {
+  0%, 100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 0.85;
+  }
+}
+
+/* Smooth custom scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 999px;
+}

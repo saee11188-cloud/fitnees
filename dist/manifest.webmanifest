@@ -1,0 +1,20 @@
+{
+  "name": "تمريني - برنامج التمارين الأسبوعي المعتمد",
+  "short_name": "تمريني",
+  "description": "تمارين يومية معتمدة من ACSM و NSCA و ACE مع أنميشن للعضلات المستفيدة وإجازة الخميس والجمعة والسبت",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b1120",
+  "theme_color": "#0b1120",
+  "orientation": "portrait",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
