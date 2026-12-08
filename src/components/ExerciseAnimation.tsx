@@ -100,7 +100,7 @@ export const ExerciseAnimation: React.FC<ExerciseAnimationProps> = ({
   compact = false,
 }) => {
   const cue = EXERCISE_CUES[animation];
-  const gifSrc = `/gifs/${exerciseId}.gif`;
+  const gifSrc = `${import.meta.env.BASE_URL}gifs/${exerciseId}.gif`;
 
   return (
     <div className="relative rounded-2xl bg-slate-950 border border-slate-800 overflow-hidden shadow-md">
